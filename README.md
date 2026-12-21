@@ -5,9 +5,8 @@ A desktop recreation of the classic Chrome T-Rex Runner game built with **C++** 
 ## 🎮 Features
 * **Main Menu:** Includes `Start`, `Audio` toggle, and `Quit` options.
 * **Classic Gameplay:** Jump over cacti and dodge obstacles across a scrolling desert ground.
-* **Sound Effects:** Toggleable audio support right from the menu.
+* **Volume Control:** Adjust the sound effects volume directly from the menu.
 * **Game Over Screen:** Clear `GAME OVER!!` overlay with a quick-restart button to jump right back in.
-* **Custom Icon:** Comes with a dedicated `google_dino.ico` desktop icon.
 
 ## 🛠️ Built With
 * **Language:** C++
@@ -24,7 +23,6 @@ Mouse: Navigate the main menu (Start, Audio, Quit) and click the restart button 
 
 <img width="1199" height="436" alt="image" src="https://github.com/user-attachments/assets/e001e8ec-1ba4-40be-9deb-4d98f349b3d6" />
 
-<img width="94" height="54" alt="image" src="https://github.com/user-attachments/assets/651fdf6c-49dd-499a-9ca3-7e6e28863b6c" />
-
+<img width="1197" height="436" alt="image" src="https://github.com/user-attachments/assets/4c75ff2c-69f0-43d6-a5da-cc61dcc72c1b" />
 
 
