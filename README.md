@@ -20,7 +20,11 @@ Space / Up Arrow: Jump
 Mouse: Navigate the main menu (Start, Audio, Quit) and click the restart button on the Game Over screen.
 
 ## 📸 Screenshots
-<img width="1197" height="436" alt="image" src="https://github.com/user-attachments/assets/65bc80d9-8506-4b50-a33c-9f34348a7da4" />
+<img width="1198" height="436" alt="image" src="https://github.com/user-attachments/assets/b86e8254-a479-440d-818d-5fbd1795e06d" />
 
-<img width="1201" height="438" alt="image" src="https://github.com/user-attachments/assets/38a7cbae-6fa0-46ff-aa8b-83c8587f90cb" />
+<img width="1199" height="436" alt="image" src="https://github.com/user-attachments/assets/e001e8ec-1ba4-40be-9deb-4d98f349b3d6" />
+
+<img width="94" height="54" alt="image" src="https://github.com/user-attachments/assets/651fdf6c-49dd-499a-9ca3-7e6e28863b6c" />
+
+
 
